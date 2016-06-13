@@ -1,0 +1,81 @@
+== Add to Course Page ==
+=== Set up OJT activity ===
+
+To add the OJT activity to a course page:
+# Login in with Editing Trainer permissions or higher
+# Navigate to the course page
+# Select Turn editing on
+# Select Add an Activity or a Resource
+# Select OJT and click Add
+# Add the OJT activity name and description and complete the other activity settings:
+## '''Display description on the course page''' when checked will display the text in the description box under the activity link on the course page
+## '''Manager sign off''' when checked there is a check box added to managers to sign off the OJT topics.
+
+        Item completion witness when checked there is check box and comment field for a witness to mark the OJT topics.
+
+    If required you can set Restricted access
+
+    Activity completion should be set to:
+
+        Completion Tracking: Show activity complete when conditions are meet
+
+        Condition: All required topics are complete and, if enabled, witnessed
+
+    Select Save and display or Save and return to course page.
+
+The OJT activity has now been set up, you now need to set up the OJT topics. These are the statements the learner will be measured against.
+OJT topics
+
+Once the activity is set up you need to add the topics and topic items that the learner is to be assessed against.
+
+    From the OJT activity evaluate page, select Edit topics from Settings menu
+
+    Select Add topic
+
+    Give your topic a name and complete the settings:
+
+        Optional completion when selected this Topic does not need to be complete for the activity to complete
+
+        Competencies if you are using competencies this is where you would select the relevant course competencies for this topic.
+
+        Allow comments when checked general comments can be added when evaluating a learner.
+
+    Select Save changes
+
+You can add as many topics as you need, once you have added you topics you need to add your topic items.
+Topic Items
+
+To add an item to a topic
+
+    From the OJT activity evaluate page, select Edit topics from Settings menu
+
+    All your topics are displayed. Select the Add topic item (green plus sign)
+
+    Add the details and select the options:
+
+        Optional Completion when checked this Topic item does not need to be complete for the activity to complete
+
+        Allow file uploads when checked this allows files to be uploaded as evidence of items
+
+    Select Save changes.
+
+Assigning OJT roles
+
+For managers and assessors they need the permission of OJT Permissions assigned at the course level.
+
+I would recommend setting up an audience and then assigned the OJT Permissions at the course level to the audience.
+As an evaluator
+
+To evaluate a user on a OJT activity you need to:
+
+    Navigate to the course page
+
+    Select the OJT activity
+
+    Select Evaluate students
+
+    The list of enrolled users displays, find the user you wish to evaluate and select Evaluate
+
+    Complete your sections
+
+    When finished select Evaluate students to select another learner
