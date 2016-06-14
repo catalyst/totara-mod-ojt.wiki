@@ -1,31 +1,40 @@
 = Help =
 This section provides instructions and support for the use of the OTJ activity module.
-== Set up OJT activity ==
-To add the OJT activity to a course page:
-# Login in with ''Editing Trainer'' permissions or higher
+== Set up OTJ activity ==
+A user with mod/benchmark:addinstance permission is able to add an OTJ activity module to a course page. To add the OTJ activity to a course page:
 # Navigate to the course page
-# Select ''Turn editing on''
-# Select ''Add an Activity or a Resource''
-# Select ''OJT'' and click ''Add''
+# Select '''Turn editing on'''
+# Select '''Add an Activity or a Resource'''
+# Select '''OTJ''' and click '''Add'''
+# Complete the OTJ activity settings
 # Add the OJT activity name and description and complete the other activity settings:
-## ''Display description on the course page'' when checked will display the text in the description box under the activity link on the course page
-## ''Manager sign off'' when checked there is a check box added to managers to sign off the OJT topics.
-## ''Item completion witness'' when checked there is check box and comment field for a witness to mark the OJT topics.
-# If required you can set ''Restricted access''
+##'''Name''': This is the name that appears on the course page for all users
+##'''Description''': This appears to all users on the OTJ page
+## '''Display description on the course page''' When selected the OTJ description displays under the activity name on the course page
+## '''Manager sign off''': When selected manager signoff is added to Topics. This appears as a checkbox under the Topics and Items. 
+## '''Item completion witness''': When Selected a witness checkbox displays for each Item in a Topic. 
+# Complete the Common module settings:
+## '''Group mode''': Allows groups to be enabled for this activity. Th default setting is '''No groups'''
+## '''Visible''' Defines if the activity is visible to learners.
+## '''ID number''': Allows you to define an ID number for the activity
+# If required you can set '''Restricted access'''
 # Activity completion should be set to:
-## ''Completion Tracking'': Show activity complete when conditions are meet
-## ''Condition'': All required topics are complete and, if enabled, witnessed
-# Select ''Save and display'' or ''Save and return to course page''.
+## '''Completion Tracking''': Show activity complete when conditions are meet
+## '''Condition''': All required topics are complete and, if enabled, witnessed
+# Select '''Save and display'' or ''Save and return to course page'''.
 
-The OJT activity has now been set up, you now need to set up the OJT topics. These are the statements the learner will be measured against.
+The OTJ activity is now added to the course page and ready for the Topics and Items. These are the statements the learner will be measured against.
 
 == OJT topics ==
-Once the activity is set up you need to add the topics and topic items that the learner is to be assessed against.
-# From the OJT activity evaluate page, select Edit topics from Settings menu
-# Select ''Add topic''
-# Give your topic a name and complete the settings:
-## ''Optional completion'' when selected this Topic does not need to be complete for the activity to complete
-## ''Competencies'' if you are using competencies this is where you would select the relevant course competencies for this topic.
+To add Topics to a OTJ activity:
+# Navigate to the course page with the OTJ activity
+# Select the OTJ activity name, the blank OTJ page displays
+# Select '''Edit topics''' from the OTJ administration menu
+# Select '''Add topic'''
+# Complete the Topic settings:
+## '''Name''': The topic name displays to all users
+## '''Optional completion''': When selected completion of this Topic is not required for the activity to complete.
+## '''Competencies''': Allows you to select competencies that are linked to this Topic from the Course Competencies ''See '''''Course Competencies''''' to learn more
 ## ''Allow comments'' when checked general comments can be added when evaluating a learner.
 # Select ''Save changes''
 
