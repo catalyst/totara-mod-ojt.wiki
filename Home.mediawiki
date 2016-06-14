@@ -1,5 +1,4 @@
 =Totara OJT activity=
-
 This is an activity module plug-in for the Totara Learning Management System (https://www.totaralms.com/solutions/totara-lms). 
 
 The OTJ Plugin adds functionality for defining, tracking and signing-off learning activities that take place on the job (OTJ). It includes a user and manager interface and reporting functionality.
@@ -23,8 +22,9 @@ In addition each item under a topic allows configuration to:
 * allow witnessing (a user with the correct permissions can witness that the learner demonstrated behaviour or completed the outlined task)
 
 ==Completion Options==
-As with all Totara LMS activities you can enable activity completion, the options include:
+As with all Totara LMS activities you can enable activity completion, the completion setting is automatically complete when all required topics are complete and, if enabled, witnessed.
 
+==Capabilities==
 The following capabilities currently exist for the module:
 * View
 * Evaluate
@@ -41,7 +41,6 @@ The OTJ activity module supports the following roles:
 * Manager
 
 ==Reporting==
-
 The OTJ activity module includes a Report Builder source that allows OTJ completions to be reported on at a site level.
 
 == Supported Versions ==
