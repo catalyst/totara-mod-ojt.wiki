@@ -1,4 +1,4 @@
-= Help =
+= Activity Configuration =
 This section provides instructions and support for the use of the OTJ activity module.
 == Set up OTJ activity ==
 A user with mod/benchmark:addinstance permission is able to add an OTJ activity module to a course page. To add the OTJ activity to a course page:
@@ -14,7 +14,7 @@ A user with mod/benchmark:addinstance permission is able to add an OTJ activity 
 ## '''Manager sign off''': When selected manager signoff is added to Topics. This appears as a checkbox under the Topics and Items. 
 ## '''Item completion witness''': When Selected a witness checkbox displays for each Item in a Topic. 
 # Complete the Common module settings:
-## '''Group mode''': Allows groups to be enabled for this activity. Th default setting is '''No groups'''
+## '''Group mode''': Allows groups to be enabled for this activity. The default setting is '''No groups'''
 ## '''Visible''' Defines if the activity is visible to learners.
 ## '''ID number''': Allows you to define an ID number for the activity
 # If required you can set '''Restricted access'''
@@ -34,29 +34,85 @@ To add Topics to a OTJ activity:
 # Complete the Topic settings:
 ## '''Name''': The topic name displays to all users
 ## '''Optional completion''': When selected completion of this Topic is not required for the activity to complete.
-## '''Competencies''': Allows you to select competencies that are linked to this Topic from the Course Competencies ''See '''''Course Competencies''''' to learn more
-## ''Allow comments'' when checked general comments can be added when evaluating a learner.
-# Select ''Save changes''
+## '''Competencies''': Allows you to select competencies that are linked to this Topic from the Course Competencies. ''See'' '''''Course Competencies''''' ''to learn more''
+## '''Allow comments''' When selected general comments enabled for the Topic. General comments appear under the topic Items
+# Select '''Save changes'''
 
-You can add as many topics as you need, once you have added you topics you need to add your topic items.
+The OTJ activity allows you to add as many topics as your require. Once the Topics are set up you are ready to set up the Items.Y
 
 == Topic Items ==
-To add an item to a topic
-# From the OJT activity evaluate page, select Edit topics from Settings menu
-# All your topics are displayed. Select the ''Add topic'' item (green plus sign)
-# Add the details and select the options:
-## ''Optional Completion'' when checked this Topic item does not need to be complete for the activity to complete
-## ''Allow file uploads'' when checked this allows files to be uploaded as evidence of items
+To add an Item to a topic
+# Navigate to the course page with the OTJ activity
+# Select the OTJ activity name, the blank OTJ page displays
+# Select '''Edit topics''' from the OTJ administration menu, all the OTJ Topics are displayed
+# Select '''Add topic item''' (a plus sign next to the Topic title)
+# Complete the Item settings:
+## '''Name''': This is the statement or activity the learner completion is measured against.
+## '''Optional Completion''': When selected this Item completion is not required for the activity completion. ''(Optional)'' appears after the Item
+## '''Allow file uploads''' When selected file upload is enabled for this Item 
 # Select ''Save changes''.
 
-= Assigning OJT roles =
-For managers and assessors they need the permission of ''OJT Permissions'' assigned at the course level.
-I would recommend setting up an audience and then assigned the ''OJT Permissions'' at the course level to the audience.
+==Editing Topics and Items==
+To edit a Topic or Item:
+# Navigate to the course page with the OTJ activity
+# Select the OTJ activity name, the OTJ page displays
+# Select '''Edit topics''' from the OTJ administration menu, all the OTJ Topics are displayed
+# Select '''Edit''' icon for the Topic or Item you wish to edit.
 
-== As an evaluator ==
-To evaluate a user on a OJT activity you need to:
-# Navigate to the course page select the OJT activity
-# Select ''Evaluate students''
-# The list of enrolled users displays, find the user you wish to evaluate and select ''Evaluate''
+'''Note''': It is not recommended to edit Topics or Items after Learners have been completed in the OTJ activity.
+
+=Roles=
+==Permissions==
+The following permissions exist for the OTJ activity module:
+* mod/benchmark:addinstance - allows a user to add the OTJ activity module to a course page. 
+** Recommended Roles:
+*** Editing Trainer
+*** Site Manager
+* mod/benchmark:evaluate - allows a user to evaluate learners in an OTJ activity
+**Recommended Roles
+*** Trainer or Assessor
+*** Editing Trainer
+*** Site Manager
+* mod/benchmark:evaluateself - allows a user to evaluate themselves in an OTJ activity
+** Recommended Roles:
+*** Learner
+* mod/benchmark:manage - allows a user to add topics and items to an OTJ activity
+** Recommended Roles:
+*** Editing Trainer
+*** Site Manager
+* mod/benchmark:signoff - allows a user to signoff a topic
+** Recommended Roles:
+*** Staff Manager (Must be applied at a system context)
+*** Site Manager
+* mod/benchmark:view - allows a user to view OTJ activities
+** Recommended Roles:
+*** Learner
+*** Staff Manager
+*** Trainer
+*** Editing Trainer
+*** Site Manager
+* mod/benchmark:witnessitem - allows a user to witness a Topic Item
+** Recommended Roles:
+*** Staff Manager
+*** Trainer
+*** Editing Trainer
+*** Site Manager
+
+'''Note''': You may require some custom roles to allow the appropriate user to hold the required permissions.
+= Evaluating Learners =
+==Trainers and Managers==
+To evaluate a user on an OJT activity:
+# Navigate to the course page and select the OTJ activity name
+# The OTJ checklist appears, select '''Evaluate students'''
+# A list of all enrolled learners is displays, find the user you wish to evaluate and select '''Evaluate'''
 # Complete your sections
-# When finished select ''Evaluate students'' to select another learner
+## When '''Comments''' are enabled remember to select '''Save comment'''
+# When finished select '''Evaluate students''' to select another learner.
+
+'''NOTE''': When '''Manager signoff''' is enabled the manager receives a Task notification when the Topic is ready for their signoff
+
+==Learners==
+When Learners are able to self evaluate:
+# Navigate to the course page and select the OTJ activity name
+# Complete your sections
+## When '''Comments''' are enabled remember to select '''Save comment'''
