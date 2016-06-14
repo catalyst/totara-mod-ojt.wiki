@@ -1,4 +1,5 @@
-= Add to Course Page =
+= Help =
+This section provides instructions and support for the use of the OTJ activity module.
 == Set up OJT activity ==
 To add the OJT activity to a course page:
 # Login in with ''Editing Trainer'' permissions or higher
