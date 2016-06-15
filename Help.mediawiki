@@ -60,6 +60,25 @@ To edit a Topic or Item:
 # Select '''Edit''' icon for the Topic or Item you wish to edit.
 
 '''Note''': It is not recommended to edit Topics or Items after Learners have been completed in the OTJ activity.
+==Course Page Competencies==
+You must have competencies enabled in Advanced Settings and at least competency hierarchy set up:
+===Add competency at course===
+To add a competency to a course
+# Navigate to the course page
+# Select '''Competencies''' from the Course administration menu
+# Select '''Assign course completion to competencies''', the Competency selection window appears
+# Choose the competencies you require and select '''Save'''
+
+The competency or competencies you selected are now linked to the course.
+
+===Add course to a competency===
+You can also link courses to competencies. To add a course to a competency you must have access to competency hierarchies.
+# Navigate to '''Manage competencies''' in Site administration > Hierarchies > Competencies
+# Select the Competency Framework from the list
+# Select the competency name in the framework
+# Select '''Assign course completions''', the course selection window appears
+# Select the course(s) required by clicking on the course name
+# Select '''Save'''
 
 =Roles=
 ==Permissions==
