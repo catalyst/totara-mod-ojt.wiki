@@ -8,7 +8,7 @@ The OJT activity allows a content creator to set up tasks and items a learner is
 ==Configuration Options==
 The OTJ activity module is flexible and supports different workflows.
 
-Current Topics configuration is allows topics to:
+Currently Topics configuration allows topics to:
 * be optional
 * be linked to course competencies
 * allow comments
