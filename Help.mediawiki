@@ -5,9 +5,8 @@ A user with mod/benchmark:addinstance permission is able to add an OTJ activity 
 # Navigate to the course page
 # Select '''Turn editing on'''
 # Select '''Add an Activity or a Resource'''
-# Select '''OTJ''' and click '''Add'''
+# Choose '''OTJ''' and select '''Add'''
 # Complete the OTJ activity settings
-# Add the OJT activity name and description and complete the other activity settings:
 ##'''Name''': This is the name that appears on the course page for all users
 ##'''Description''': This appears to all users on the OTJ page
 ## '''Display description on the course page''' When selected the OTJ description displays under the activity name on the course page
