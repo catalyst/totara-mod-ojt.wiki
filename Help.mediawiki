@@ -37,7 +37,7 @@ To add Topics to a OTJ activity:
 ## '''Allow comments''' When selected general comments enabled for the Topic. General comments appear under the topic Items
 # Select '''Save changes'''
 
-The OTJ activity allows you to add as many topics as your require. Once the Topics are set up you are ready to set up the Items.Y
+The OTJ activity allows you to add as many topics as your require. Once the Topics are set up you are ready to set up the Items.
 
 == Topic Items ==
 To add an Item to a topic
