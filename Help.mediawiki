@@ -42,7 +42,7 @@ The OTJ activity allows you to add as many topics as your require. Once the Topi
 == Topic Items ==
 To add an Item to a topic
 # Navigate to the course page with the OTJ activity
-# Select the OTJ activity name, the blank OTJ page displays
+# Select the OTJ activity name, the OTJ page displays
 # Select '''Edit topics''' from the OTJ administration menu, all the OTJ Topics are displayed
 # Select '''Add topic item''' (a plus sign next to the Topic title)
 # Complete the Item settings:
