@@ -1,15 +1,15 @@
 = Activity Configuration =
-This section provides instructions and support for the use of the OTJ activity module.
-== Set up OTJ activity ==
-A user with mod/benchmark:addinstance permission is able to add an OTJ activity module to a course page. To add the OTJ activity to a course page:
+This section provides instructions and support for the use of the OJT activity module.
+== Set up OJT activity ==
+A user with mod/benchmark:addinstance permission is able to add an OJT activity module to a course page. To add the OJT activity to a course page:
 # Navigate to the course page
 # Select '''Turn editing on'''
 # Select '''Add an Activity or a Resource'''
-# Choose '''OTJ''' and select '''Add'''
-# Complete the OTJ activity settings
+# Choose '''OJT''' and select '''Add'''
+# Complete the OJT activity settings
 ##'''Name''': This is the name that appears on the course page for all users
-##'''Description''': This appears to all users on the OTJ page
-## '''Display description on the course page''' When selected the OTJ description displays under the activity name on the course page
+##'''Description''': This appears to all users on the OJT page
+## '''Display description on the course page''' When selected the OJT description displays under the activity name on the course page
 ## '''Manager sign off''': When selected manager signoff is added to Topics. This appears as a checkbox under the Topics and Items. 
 ## '''Item completion witness''': When Selected a witness checkbox displays for each Item in a Topic. 
 # Complete the Common module settings:
@@ -22,13 +22,13 @@ A user with mod/benchmark:addinstance permission is able to add an OTJ activity 
 ## '''Condition''': All required topics are complete and, if enabled, witnessed
 # Select '''Save and display'' or ''Save and return to course page'''.
 
-The OTJ activity is now added to the course page and ready for the Topics and Items. These are the statements the learner will be measured against.
+The OJT activity is now added to the course page and ready for the Topics and Items. These are the statements the learner will be measured against.
 
 == OJT topics ==
-To add Topics to a OTJ activity:
-# Navigate to the course page with the OTJ activity
-# Select the OTJ activity name, the blank OTJ page displays
-# Select '''Edit topics''' from the OTJ administration menu
+To add Topics to a OJT activity:
+# Navigate to the course page with the OJT activity
+# Select the OJT activity name, the blank OJT page displays
+# Select '''Edit topics''' from the OJT administration menu
 # Select '''Add topic'''
 # Complete the Topic settings:
 ## '''Name''': The topic name displays to all users
@@ -37,13 +37,13 @@ To add Topics to a OTJ activity:
 ## '''Allow comments''' When selected general comments enabled for the Topic. General comments appear under the topic Items
 # Select '''Save changes'''
 
-The OTJ activity allows you to add as many topics as your require. Once the Topics are set up you are ready to set up the Items.
+The OJT activity allows you to add as many topics as your require. Once the Topics are set up you are ready to set up the Items.
 
 == Topic Items ==
 To add an Item to a topic
-# Navigate to the course page with the OTJ activity
-# Select the OTJ activity name, the OTJ page displays
-# Select '''Edit topics''' from the OTJ administration menu, all the OTJ Topics are displayed
+# Navigate to the course page with the OJT activity
+# Select the OJT activity name, the OJT page displays
+# Select '''Edit topics''' from the OJT administration menu, all the OJT Topics are displayed
 # Select '''Add topic item''' (a plus sign next to the Topic title)
 # Complete the Item settings:
 ## '''Name''': This is the statement or activity the learner completion is measured against.
@@ -53,12 +53,12 @@ To add an Item to a topic
 
 ==Editing Topics and Items==
 To edit a Topic or Item:
-# Navigate to the course page with the OTJ activity
-# Select the OTJ activity name, the OTJ page displays
-# Select '''Edit topics''' from the OTJ administration menu, all the OTJ Topics are displayed
+# Navigate to the course page with the OJT activity
+# Select the OJT activity name, the OJT page displays
+# Select '''Edit topics''' from the OJT administration menu, all the OJT Topics are displayed
 # Select '''Edit''' icon for the Topic or Item you wish to edit.
 
-'''Note''': It is not recommended to edit Topics or Items after Learners have been completed in the OTJ activity.
+'''Note''': It is not recommended to edit Topics or Items after Learners have been completed in the OJT activity.
 ==Course Page Competencies==
 You must have competencies enabled in Advanced Settings and at least competency hierarchy set up:
 ===Add competency at course===
@@ -81,20 +81,20 @@ You can also link courses to competencies. To add a course to a competency you m
 
 =Roles=
 ==Permissions==
-The following permissions exist for the OTJ activity module:
-* mod/benchmark:addinstance - allows a user to add the OTJ activity module to a course page. 
+The following permissions exist for the OJT activity module:
+* mod/benchmark:addinstance - allows a user to add the OJT activity module to a course page. 
 ** Recommended Roles:
 *** Editing Trainer
 *** Site Manager
-* mod/benchmark:evaluate - allows a user to evaluate learners in an OTJ activity
+* mod/benchmark:evaluate - allows a user to evaluate learners in an OJT activity
 **Recommended Roles
 *** Trainer or Assessor
 *** Editing Trainer
 *** Site Manager
-* mod/benchmark:evaluateself - allows a user to evaluate themselves in an OTJ activity
+* mod/benchmark:evaluateself - allows a user to evaluate themselves in an OJT activity
 ** Recommended Roles:
 *** Learner
-* mod/benchmark:manage - allows a user to add topics and items to an OTJ activity
+* mod/benchmark:manage - allows a user to add topics and items to an OJT activity
 ** Recommended Roles:
 *** Editing Trainer
 *** Site Manager
@@ -102,7 +102,7 @@ The following permissions exist for the OTJ activity module:
 ** Recommended Roles:
 *** Staff Manager (Must be applied at a system context)
 *** Site Manager
-* mod/benchmark:view - allows a user to view OTJ activities
+* mod/benchmark:view - allows a user to view OJT activities
 ** Recommended Roles:
 *** Learner
 *** Staff Manager
@@ -120,8 +120,8 @@ The following permissions exist for the OTJ activity module:
 = Evaluating Learners =
 ==Trainers and Managers==
 To evaluate a user on an OJT activity:
-# Navigate to the course page and select the OTJ activity name
-# The OTJ checklist appears, select '''Evaluate students'''
+# Navigate to the course page and select the OJT activity name
+# The OJT checklist appears, select '''Evaluate students'''
 # A list of all enrolled learners is displays, find the user you wish to evaluate and select '''Evaluate'''
 # Complete your sections
 ## When '''Comments''' are enabled remember to select '''Save comment'''
