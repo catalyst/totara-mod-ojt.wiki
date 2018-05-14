@@ -43,6 +43,3 @@ The OJT activity module supports the following roles:
 ==Reporting==
 The OJT activity module includes a Report Builder source that allows OTJ completions to be reported on at a site level.
 
-== Supported Versions ==
-* 2.7 (OJT_27 branch)
-* 2.9 (OJT_29 branch)
