@@ -1,4 +1,5 @@
 # Download a .zip of the version branch you require and extract locally
 # Copy the contents of mod/ into your Totara's mod/ folder
-# Copy the contents of totara/reportbuilder/embedded/ into your Totara's totara/reportbuilder/embedded/ folder
+# For versions t29 and lower
+## Copy the contents of totara/reportbuilder/embedded/ into your Totara's totara/reportbuilder/embedded/ folder
 # Visit /admin/index.php on your Totara system to install
